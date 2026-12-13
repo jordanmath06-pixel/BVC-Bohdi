@@ -1,0 +1,14 @@
+Privacy Policy
+Last Updated: December 13, 2026
+
+Data Collected: The Bot does not collect, store, or sell personal user data, message histories, or private account details.
+
+Operational Data: To function properly, the Bot only processes:
+
+Publicly accessible match schedule text fetched from the BVC competition portal (cached locally on the host server solely to detect new schedule updates).
+
+The Discord Channel ID configured by the server administrator for posting automated updates, and temporary interaction metadata required by Discord to reply to /draw slash commands.
+
+Third-Party Services: The Bot operates on Discord’s API and retrieves public web data from Knack (bvc.knack.com). Use of Discord is governed by Discord’s Privacy Policy.
+
+Data Retention & Contact: No personal user records are retained. Server administrators can remove the Bot from their server at any time to immediately revoke its access.
